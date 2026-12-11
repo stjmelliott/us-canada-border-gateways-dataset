@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "2026 U.S.-Canada Commercial Border Gateways & Ocean-Rail Ports Reference Dataset"
+message: "If you use this open cross-border freight infrastructure dataset in research, routing engines, or software, please cite it as below."
+type: dataset
+authors:
+  - family-names: "Elliott"
+    given-names: "Scott"
+    affiliation: "Exspeedite LLC"
+  - name: "Exspeedite Research (Exspeedite LLC)"
+    city: "Minneapolis"
+    region: "MN"
+    country: "US"
+    website: "https://exspeedite.com"
+version: "2026.12.0"
+date-released: "2026-12-11"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/stjmelliott/us-canada-border-gateways-dataset"
+url: "https://exspeedite.com/us-canada-border-gateways-directory"
+keywords:
+  - canada
+  - us-canada
+  - freight
+  - logistics
+  - customs
+  - open-data
+  - exspeedite
